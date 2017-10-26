@@ -31,8 +31,9 @@ In this assignment, I have used the Four Square API.
 <p>Below is the update operation on the particular given name for the restaurant /updation of the particular venue name in mongodb</p>
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment9/blob/master/Documentation/Update%20Venue.PNG">
 
+
 Venue name updated in the Collection in Mongo db (Ronzio Happy Weekend Pizza from Ronzio Happy Pizza )
-<img src="">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment9/blob/master/Documentation/updated%20venue.png">
 
 Below is the deleted operation,user can give the name to delete a particular venue from the Mongodb
 <img src="">
