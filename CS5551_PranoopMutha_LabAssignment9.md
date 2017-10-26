@@ -25,7 +25,7 @@ In this assignment, I have used the Four Square API.
 <img src="">
 
 <p>User has an option to modify the response related restaurants names and can able to delete the restaurant from the DB. The web application allows to Update Venues and Delete Venues such that user can update a particular restaurant name and can also delete the particular data from the DB. After successfully updates and deletes an acknowledgment will be displayed on the screen</p>
-
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment9/blob/master/Documentation/show%20data.PNG">
 
 
 <p>Below is the update operation on the particular given name for the restaurant /updation of the particular venue name in mongodb</p>
@@ -39,7 +39,7 @@ Below is the deleted operation,user can give the name to delete a particular ven
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment9/blob/master/Documentation/dELETE%20VENUE.PNG">
 
 Deletion of the particular venue from the collection- JSON object in the MongoDb
-<img src="">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment9/blob/master/Documentation/show%20data%202.PNG">
 
 
 Click here for the Source Code Link: [Source Code](https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment9)
