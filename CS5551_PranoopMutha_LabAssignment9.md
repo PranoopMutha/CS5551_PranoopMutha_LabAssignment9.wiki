@@ -16,6 +16,7 @@ In this assignment, I have used the Four Square API.
 **Output Screenshots:**
 
 <p>This is my home screen for web application HUNGRY SEARCH!! Here we can give the location and type of food which you are interested, then it will get a response which has the top 5 restaurants in that location. </p>
+<img src="">
 
 
 <p>Once the user enters the search query for his location and food item then the resulted restaurants near by will be fetched through a rest service call.Then the JSON object received as response will be saved as a collection in the mongo db to perform further operations .</p>
