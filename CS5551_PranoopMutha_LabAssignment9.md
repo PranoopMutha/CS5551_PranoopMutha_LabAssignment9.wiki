@@ -36,9 +36,10 @@ Venue name updated in the Collection in Mongo db (Ronzio Happy Weekend Pizza fro
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment9/blob/master/Documentation/updated%20venue.png">
 
 Below is the deleted operation,user can give the name to delete a particular venue from the Mongodb
-<img src="">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment9/blob/master/Documentation/dELETE%20VENUE.PNG">
 
 Deletion of the particular venue from the collection- JSON object in the MongoDb
+<img src="">
 
 
 Click here for the Source Code Link: [Source Code](https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment9)
