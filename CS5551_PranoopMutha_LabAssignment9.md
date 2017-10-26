@@ -19,7 +19,7 @@ In this assignment, I have used the Four Square API.
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment9/blob/master/Documentation/HomePage.PNG">
 
 <p>Once the user enters the search query for his location and food item then the resulted restaurants near by will be fetched through a rest service call.Then the JSON object received as response will be saved as a collection in the mongo db to perform further operations .</p>
-<img src="">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment9/blob/master/Documentation/Foursquare%20API%20output.PNG">
 
 <p>The out put populated for the search which is resulted from the rest service call of Four square API </p>
 <img src="">
